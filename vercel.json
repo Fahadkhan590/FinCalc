@@ -90,6 +90,16 @@
       "source": "/crypto-to-fiat-converter",
       "destination": "/crypto-to-fiat-converter.html",
       "permanent": true
+    },
+    {
+      "source": "/pakistan-income-tax-calculator.html",
+      "destination": "/#tax",
+      "permanent": true
+    },
+    {
+      "source": "/pakistan-income-tax-calculator",
+      "destination": "/#tax",
+      "permanent": true
     }
   ],
   "headers": [
