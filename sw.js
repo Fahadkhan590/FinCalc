@@ -40,7 +40,7 @@
  * Bump this on every deploy that changes the shell. On activation the worker
  * deletes EVERY other cache, so no visitor can keep seeing an old version.
  */
-const CACHE_VERSION = 'fch-shell-v15';
+const CACHE_VERSION = 'fch-shell-v16';
 const SHELL_CACHE = CACHE_VERSION;
 
 /**
@@ -88,7 +88,7 @@ const OFFLINE_INFO_HTML = `<!DOCTYPE html>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Offline · FinCalcHub</title>
+<title>Offline · FinCalcHub Marketing</title>
 <style>
   :root{color-scheme:dark}
   *{box-sizing:border-box}
@@ -117,7 +117,7 @@ const OFFLINE_INFO_HTML = `<!DOCTYPE html>
     <h1>You're offline</h1>
     <p>This page needs an internet connection. The Quick Calculator (Simple &amp; Scientific) still works from the home screen while offline.</p>
     <button type="button" id="reconnect">Reconnect to continue</button>
-    <div><a class="home" href="/">← Back to FinCalcHub</a></div>
+    <div><a class="home" href="/">← Back to FinCalcHub Marketing</a></div>
   </main>
   <script>
     (function(){
