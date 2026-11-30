@@ -57,7 +57,7 @@ function makeCsp(nonce: string): string {
   const scriptSrc = [
     "'self'",
     `'nonce-${nonce}'`,
-    'https://www.googletagmanager.com',
+    'https://googletagmanager.com',
     'https://googletagmanager.com',
     ...scriptHashes.map((hash) => `'sha256-${hash}'`),
   ].join(' ');
@@ -65,10 +65,10 @@ function makeCsp(nonce: string): string {
   return [
     "default-src 'self'",
     `script-src ${scriptSrc}`,
-    "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com",
-    "font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com",
-    "img-src 'self' data: blob: https://api.producthunt.com https://fazier.com https://www.justsimple.tools https://www.directree.io",
-    "connect-src 'self' https://analytics.google.com https://www.google-analytics.com https://www.googletagmanager.com https://www.google.com https://stats.g.doubleclick.net https://api.producthunt.com https://fazier.com",
+    "style-src 'self' 'unsafe-inline' https://googleapis.com https://cloudflare.com",
+    "font-src 'self' https://gstatic.com https://cloudflare.com",
+    "img-src 'self' data: blob: https://producthunt.com https://fazier.com https://justsimple.tools https://directree.io",
+    "connect-src 'self' https://google.com https://google-analytics.com https://googletagmanager.com https://google.com https://doubleclick.net https://producthunt.com https://fazier.com",
     "frame-ancestors 'none'",
     "frame-src 'none'",
     "object-src 'none'",
@@ -109,7 +109,6 @@ export const config = {
     '/compound-interest-calculator.html',
     '/sip-calculator.html',
     '/retirement-calculator.html',
-    '/pakistan-income-tax-calculator.html',
     '/savings-goal-calculator.html',
     '/freelance-earnings-calculator.html',
     '/crypto-to-fiat-converter.html',
