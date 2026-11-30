@@ -18,36 +18,36 @@ The site has 15 calculators:
 
 - ROAS Planner.
 - A/B Split-Test Calculator.
-- SaaS CAC & LTV Calculator.
+- SaaS LTV & CAC Calculator.
 - E-Commerce Per-Unit Profit Calculator.
-- Profit Margin Calculator.
-- Invoice Calculator.
-- Freelancer Hourly Rate Calculator.
-- Compound Interest Calculator.
+- Profit Margin & Markup Calculator.
+- Freelance Earnings & Upwork Fees Calculator.
+- Freelance Pay & Hourly Rate Calculator.
+- Compound Interest Calculator with Monthly Contributions.
 - SIP Investment Planner.
 - Income Tax Calculator.
 - Savings Goal Calculator.
-- Retirement Planning Calculator.
-- Cryptocurrency-to-fiat converter for Bitcoin, Ethereum, and Solana.
+- Retirement Planning & Expenses Calculator.
+- Crypto to Fiat Converter for Bitcoin, Ethereum, and Solana.
 - Simple Calculator.
 - Scientific Calculator.
 
 ## Dedicated Calculator Pages
 
-Each main calculator also has its own page with a formula, a worked example and FAQs. The homepage hash links (for example `/#roas`) still open the matching tab on the homepage.
+Each main calculator also has its own page with a formula, a worked example and FAQs. The homepage hash links (for example `/#roas` or `/#tax`) still open the matching tab on the homepage.
 
-- [ROAS Calculator](https://www.fincalchub.xyz/roas-calculator.html) — ROAS and break-even ROAS from ad revenue, ad spend and gross margin.
-- [A/B Test Calculator](https://www.fincalchub.xyz/ab-test-significance-calculator.html) — Conversion rates, uplift, z-score, confidence and a sample-size check for two page versions.
-- [CAC & LTV Calculator](https://www.fincalchub.xyz/saas-cac-ltv-calculator.html) — Customer acquisition cost, lifetime value, LTV:CAC ratio, ROI and payback period.
-- [Freelance Hourly Rate](https://www.fincalchub.xyz/freelance-hourly-rate-calculator.html) — Hourly and daily rate from an income goal, expenses, tax rate, billable hours and time off.
-- [Ecommerce Profit](https://www.fincalchub.xyz/ecommerce-profit-calculator.html) — Net profit per unit, net margin and markup after product, shipping, fee and ad costs.
-- [Profit Margin](https://www.fincalchub.xyz/profit-margin-calculator.html) — Profit, profit margin and markup from cost and selling price.
-- [Compound Interest](https://www.fincalchub.xyz/compound-interest-calculator.html) — Future value with a chosen compounding frequency and monthly contributions.
-- [SIP Calculator](https://www.fincalchub.xyz/sip-calculator.html) — Maturity value, total invested and gain for a monthly SIP at an assumed constant return.
-- [Retirement Calculator](https://www.fincalchub.xyz/retirement-calculator.html) — Retirement corpus and monthly saving needed from age, expenses, inflation and return.
-- [Savings Goal Calculator](https://www.fincalchub.xyz/savings-goal-calculator.html) — Monthly amount needed to reach a savings goal by a deadline.
-- [Freelance Earnings](https://www.fincalchub.xyz/freelance-earnings-calculator.html) — Gross invoice, platform fee, tax withheld and take-home pay for freelance work.
-- [Crypto to Fiat Converter](https://www.fincalchub.xyz/crypto-to-fiat-converter.html) — Bitcoin, Ethereum and Solana converted to 30 fiat currencies using CoinGecko reference prices.
+- [Crypto to Fiat Converter](https://www.fincalchub.xyz/crypto-to-fiat-converter.html) — Live Bitcoin (BTC), Ethereum (ETH), and Solana (SOL) converter to 30 fiat currencies (USD, EUR, GBP, PKR, INR, AED, and more) using CoinGecko reference prices.
+- [Ecommerce Profit Calculator](https://www.fincalchub.xyz/ecommerce-profit-calculator.html) — Net profit per unit, net margin, and markup for Shopify, Squarespace, Amazon, and Daraz sellers after product, shipping, fee, and ad costs.
+- [Freelance Pay & Hourly Rate Calculator](https://www.fincalchub.xyz/freelance-hourly-rate-calculator.html) — Ideal freelance hourly rate, daily rate, and wage target from desired monthly income, expenses, tax rate, billable hours, and paid time off.
+- [Freelance Earnings & Upwork Fees Calculator](https://www.fincalchub.xyz/freelance-earnings-calculator.html) — Gross invoice, platform fee cut (Upwork, Fiverr), tax withheld, and net take-home pay for freelance work.
+- [ROAS Calculator](https://www.fincalchub.xyz/roas-calculator.html) — Return on Ad Spend (ROAS) and break-even ROAS from ad revenue, ad spend, and gross margin.
+- [SaaS LTV & CAC Calculator](https://www.fincalchub.xyz/saas-cac-ltv-calculator.html) — Customer lifetime value (LTV), customer acquisition cost (CAC), LTV:CAC ratio, ROI, and CAC payback period in months.
+- [A/B Test Significance & Split Test Confidence Calculator](https://www.fincalchub.xyz/ab-test-significance-calculator.html) — Conversion rates, relative uplift, Z-score, statistical significance, and sample-size check for control vs. variant tests.
+- [Profit Margin & Markup Calculator](https://www.fincalchub.xyz/profit-margin-calculator.html) — Profit, gross profit margin %, and markup % from cost price and selling price.
+- [Compound Interest Calculator with Monthly Contributions](https://www.fincalchub.xyz/compound-interest-calculator.html) — Future value and interest earned with daily, monthly, quarterly, or annual compounding and monthly contributions.
+- [SIP Calculator](https://www.fincalchub.xyz/sip-calculator.html) — Systematic Investment Plan maturity value, total invested, and wealth gained at an expected annual return.
+- [Retirement Planning & Expenses Calculator](https://www.fincalchub.xyz/retirement-calculator.html) — Inflation-adjusted monthly retirement expenses, total retirement corpus needed, and monthly savings target.
+- [Savings Goal Calculator](https://www.fincalchub.xyz/savings-goal-calculator.html) — Monthly deposit needed to reach a target savings goal by a deadline.
 
 ## Important Calculation Assumptions
 
