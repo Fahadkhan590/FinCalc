@@ -40,7 +40,7 @@
  * Bump this on every deploy that changes the shell. On activation the worker
  * deletes EVERY other cache, so no visitor can keep seeing an old version.
  */
-const CACHE_VERSION = 'fch-shell-v16';
+const CACHE_VERSION = 'fch-shell-v17';
 const SHELL_CACHE = CACHE_VERSION;
 
 /**
