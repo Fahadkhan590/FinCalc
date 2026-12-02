@@ -1,4 +1,4 @@
-# FinCalcHub robots.txt - https://www.fincalchub.xyz/robots.txt
+# FinCalcHub Marketing robots.txt - https://www.fincalchub.xyz/robots.txt
 User-agent: *
 Allow: /
 
